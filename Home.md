@@ -1,1 +1,1 @@
-Welcome to the season-5-modpack wiki!
+Welcome to the Season 5 Wiki, there's really not much here other than install instructions. If you want more pages added, make an [issue](https://github.com/devOS-Sanity-Edition/season-5-modpack/issues) or bug Devin about it in the server.

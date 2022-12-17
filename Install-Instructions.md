@@ -10,7 +10,8 @@
 - Click `OK` on the bottom
 - Pack will start installing
     - If you get `One or more mods from this modpack are Optional. They will be downloaded, but disabled by default!`, just click `OK`
-    ![image](https://user-images.githubusercontent.com/99072163/208269316-7b29b799-0a0e-427a-b6c0-435725ff98f4.png)
+    
+![image](https://user-images.githubusercontent.com/99072163/208269316-7b29b799-0a0e-427a-b6c0-435725ff98f4.png)
 
 - Double click on pack/press `Launch` when you're ready to play c:
 

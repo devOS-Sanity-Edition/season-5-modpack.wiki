@@ -30,6 +30,18 @@
     - If asked `The instance's name seems to include the old version. Would you like to update it?`, click on `Yes`
 - You should be put back to the main Prism Launcher screen, double click on pack/press `Launch` when you're ready to play c:
 
+## Updating Quilt Loader
+
+- Open up your launcher
+- Single click on your pack to select it
+- Click on `Edit` in the right side panel
+- Go to the `Version` tab
+- Single click on `Quilt Loader`
+- Click on `Change Version` on the right side panel
+- Click on `0.17.8`
+- Click on `OK`
+- New Quilt Loader should now be applied
+
 # Vanilla Launcher
 
 gimme a moment because i dont have vanilla launcher on my computer uhhhhhhhhhhh
